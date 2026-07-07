@@ -30,7 +30,7 @@ uv tool install --python 3.12 'skillspector[mcp] @ git+https://github.com/NVIDIA
 Copy this repo into your Grok skills directory:
 
 ```bash
-git clone https://github.com/Oragon-ai/install-skill-safe.git ~/.grok/skills/install-skill-safe
+git clone https://github.com/FrancoEscob/install-skill-safe.git ~/.grok/skills/install-skill-safe
 chmod +x ~/.grok/skills/install-skill-safe/scripts/*.sh
 ```
 
